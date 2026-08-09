@@ -1,12 +1,14 @@
-<p align="center">
-  <img src="images/genesisl1-logo.png" alt="GenesisL1 Logo" width="150"/>
-</p>
+<div align="center">
+
+<img src="images/genesisl1-logo.png" alt="GenesisL1 Logo" width="150"/>
 
 # GenesisL1 Infrastructure
 
 Public infrastructure services operated by GenesisL1 Validator – **Vicky_Pulsican**
 
 RPC • REST API • EVM JSON-RPC • WSS • Future Snapshot Service
+
+</div>
 
 This repository provides reliable public GenesisL1 infrastructure for developers, validators, wallets, explorers, dApps, and community members.
 
